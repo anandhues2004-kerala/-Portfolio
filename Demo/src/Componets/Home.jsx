@@ -57,8 +57,8 @@ const Home = () => {
                   <span className="mt-0.5 block text-lg font-black uppercase text-[#34e08a] sm:text-2xl">
                     FULLSTACK
                   </span>
-                  <span className="mt-0.5 block text-sm font-medium lowercase text-slate-300 sm:text-lg">
-                    fullstack
+                  <span className="mt-0.5 block text-lg font-black uppercase text-[#34e08a] sm:text-2xl">
+                    DEVELOPER
                   </span>
                 </h1>
               </div>
