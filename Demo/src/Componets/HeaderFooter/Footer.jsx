@@ -20,9 +20,6 @@ const Footer = () => {
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-8 px-6 py-12 md:flex-row md:justify-between">
         {/* Brand */}
         <div className="flex flex-col items-center gap-3 text-center md:flex-row md:text-left">
-          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-[#34e08a] text-sm font-black tracking-tighter text-[#090d12]">
-            AE
-          </span>
           <div>
             <h2 className="text-lg font-extrabold uppercase tracking-[0.14em] text-white">
               Ananthu ES
